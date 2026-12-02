@@ -1,23 +1,20 @@
+
 {
-    "version":  "0.2.0",
-    "configurations":  [
-                           {
-                               "args":  [
-
-                                        ],
-                               "miDebuggerPath":  "C:\\msys64\\ucrt64\\bin\\gdb.exe",
-                               "type":  "cppdbg",
-                               "cwd":  "${workspaceFolder}",
-                               "externalConsole":  true,
-                               "environment":  [
-
-                                               ],
-                               "name":  "VierGewinnt - Debug",
-                               "MIMode":  "gdb",
-                               "stopAtEntry":  false,
-                               "preLaunchTask":  "VierGewinnt Build",
-                               "program":  "${workspaceFolder}/VierGewinnt_V3_Wroblewski_Daniel_12-03-26/VierGewinnt.exe",
-                               "request":  "launch"
-                           }
-                       ]
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "VierGewinnt - Debug",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/VierGewinnt_V3_Wroblewski_Daniel_12-03-26/VierGewinnt.exe",
+            "cwd": "${workspaceFolder}/VierGewinnt_V3_Wroblewski_Daniel_12-03-26",
+            "args": [],
+            "stopAtEntry": false,
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:/msys64/ucrt64/bin/gdb.exe",
+            "preLaunchTask": "VierGewinnt Build"
+        }
+    ]
 }
