@@ -1,0 +1,36 @@
+﻿{
+    "version":  "2.0.0",
+    "tasks":  [
+                  {
+                      "label":  "VierGewinnt Build",
+                      "problemMatcher":  [
+                                             "$gcc"
+                                         ],
+                      "command":  "C:\\msys64\\ucrt64\\bin\\g++.exe",
+                      "type":  "process",
+                      "args":  [
+                                   "-std=c++17",
+                                   "-g",
+                                   "-Wall",
+                                   "-Wextra",
+                                   "-I.",
+                                   "-Iinclude",
+                                   "-Isrc",
+                                   "src/main.cpp",
+                                   "src/Dateien.cpp",
+                                   "src/Spiel.cpp",
+                                   "src/Spieler.cpp",
+                                   "src/Spielfeld.cpp",
+                                   "-o",
+                                   "VierGewinnt.exe"
+                               ],
+                      "options":  {
+                                      "cwd":  "${workspaceFolder}/VierGewinnt_V3_Wroblewski_Daniel_12-03-26"
+                                  },
+                      "group":  {
+                                    "kind":  "build",
+                                    "isDefault":  true
+                                }
+                  }
+              ]
+}

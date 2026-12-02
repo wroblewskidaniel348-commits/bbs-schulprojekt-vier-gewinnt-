@@ -1,0 +1,23 @@
+﻿{
+    "version":  "0.2.0",
+    "configurations":  [
+                           {
+                               "args":  [
+
+                                        ],
+                               "miDebuggerPath":  "C:\\msys64\\ucrt64\\bin\\gdb.exe",
+                               "type":  "cppdbg",
+                               "cwd":  "${workspaceFolder}/VierGewinnt_V3_Wroblewski_Daniel_12-03-26",
+                               "externalConsole":  true,
+                               "environment":  [
+
+                                               ],
+                               "name":  "VierGewinnt - Debug",
+                               "MIMode":  "gdb",
+                               "stopAtEntry":  false,
+                               "preLaunchTask":  "VierGewinnt Build",
+                               "program":  "${workspaceFolder}/VierGewinnt_V3_Wroblewski_Daniel_12-03-26/VierGewinnt.exe",
+                               "request":  "launch"
+                           }
+                       ]
+}
