@@ -1,4 +1,4 @@
-﻿{
+{
     "version":  "0.2.0",
     "configurations":  [
                            {
@@ -7,7 +7,7 @@
                                         ],
                                "miDebuggerPath":  "C:\\msys64\\ucrt64\\bin\\gdb.exe",
                                "type":  "cppdbg",
-                               "cwd":  "${workspaceFolder}/VierGewinnt_V3_Wroblewski_Daniel_12-03-26",
+                               "cwd":  "${workspaceFolder}",
                                "externalConsole":  true,
                                "environment":  [
 
